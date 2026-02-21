@@ -9,14 +9,14 @@ export default function Header() {
 
   return (
     <header className="w-full border-b bg-white">
-      <div className="max-w-7xl mx-auto px-4 flex items-center justify-between">
+      <div className="max-w-7xl mx-auto py-2 px-4 flex items-center justify-between">
         
         <Link href="/" className="flex items-center">
           <Image
             src="/logo.png"
             alt="Vagamon Homes & Resorts"
-            width={120}
-            height={36}
+            width={100}
+            height={30}
             priority
           />
         </Link>

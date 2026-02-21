@@ -24,7 +24,6 @@ export default function HeroSection() {
   return (
     <section className="relative w-full h-[80vh] overflow-hidden">
       
-      {/* Slider */}
       <div
         className="flex h-full transition-transform duration-700 ease-in-out"
         style={{ transform: `translateX(-${current * 100}%)` }}
@@ -41,8 +40,6 @@ export default function HeroSection() {
           </div>
         ))}
       </div>
-
-      {/* Overlay */}
       <div className="absolute inset-0 bg-black/50 flex items-center">
         <div className="max-w-7xl mx-auto px-6 text-white">
           <h1 className="text-3xl md:text-5xl font-bold leading-tight">
