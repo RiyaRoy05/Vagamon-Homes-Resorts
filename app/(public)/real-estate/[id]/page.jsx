@@ -56,7 +56,7 @@ export default function RealEstateDetailPage() {
   return (
     <main className="bg-gray-50 min-h-screen py-16">
       <div className="max-w-7xl mx-auto px-6">
-        
+
         {/* Title */}
         <div className="mb-8">
           <h1 className="text-3xl md:text-4xl font-bold text-gray-900">
@@ -80,7 +80,7 @@ export default function RealEstateDetailPage() {
 
         {/* Details */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-10">
-          
+
           {/* Description */}
           <div className="md:col-span-2">
             <h2 className="text-2xl font-semibold text-gray-900 mb-4">
@@ -110,7 +110,7 @@ export default function RealEstateDetailPage() {
             </p>
 
             <a
-              href="https://wa.me/919999999999"
+              href="https://wa.me/918086666453"
               target="_blank"
               className="block text-center bg-green-700 hover:bg-green-800 text-white py-3 rounded-md font-medium transition"
             >
